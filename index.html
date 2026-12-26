@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abukar Hassan portfolio</title>
+<meta name="claude:search" content="Portfolio website of a graphic and multimedia designer. About, skills, certificates, a filterable design gallery with a large image viewer, and contact details.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home">Abukar</a>
+  <button type="button" class="theme" id="theme"></button>
+  <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  <nav id="nav">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#certs">Certificates</a><a href="#work">Work</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main>
+<section id="home" class="hero"><div class="wrap split">
+  <div>
+    <p class="kicker">Graphic &amp; multimedia designer, Mogadishu</p>
+    <h1 class="frame">Abukar Hassan Omar<i></i><i></i><i></i><i></i></h1>
+    <p class="lead">I design logos, advertising posters, food menus and other visuals that present your business beautifully.</p>
+    <div class="actions"><a class="btn primary" href="#work">View my work</a><a class="btn" href="#contact">Contact me</a></div>
+  </div>
+  <div class="showcase" id="showcase" aria-hidden="true"></div>
+</div></section>
+
+<section id="about"><div class="wrap split">
+  <div class="avatar" id="avatar">AH</div>
+  <div>
+    <h2>About me</h2>
+    <p>My name is Abukar Hassan Omar. I graduated from Jamhuriya University, where I studied Computer Application.</p>
+    <p>My strength is multimedia: graphic design and video editing. I work as a freelancer.</p>
+    <dl class="facts"><div><dt id="count">91</dt><dd>Designs</dd></div><div><dt>10</dt><dd>Categories</dd></div><div><dt>4</dt><dd>Multimedia tools</dd></div></dl>
+  </div>
+</div></section>
+
+<section id="skills" class="alt"><div class="wrap">
+  <h2>My skills</h2>
+  <div class="cards four">
+    <article class="skill"><strong>Photoshop</strong><span>Photo editing, posters and mockups.</span></article>
+    <article class="skill"><strong>Illustrator</strong><span>Logos, color palettes and vector artwork.</span></article>
+    <article class="skill"><strong>Premiere Pro</strong><span>Video cutting and editing.</span></article>
+    <article class="skill"><strong>After Effects</strong><span>Motion graphics and visual effects.</span></article>
+  </div>
+  <p class="also">Also: InDesign, Figma, Canva.</p>
+</div></section>
+
+<section id="certs"><div class="wrap">
+  <h2>Certificates</h2>
+  <p class="sub">Click a certificate to enlarge it.</p>
+  <div class="cards" id="certList"></div>
+</div></section>
+
+<section id="work" class="alt"><div class="wrap">
+  <h2>My work</h2>
+  <p class="sub">Choose a category, then click an image to enlarge it.</p>
+  <div class="filters" id="filters"></div>
+  <div class="gallery" id="gallery"></div>
+  <button class="btn more" id="more">Show more</button>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact me</h2>
+  <p class="sub">Need a logo, poster or video? Send me a message.</p>
+  <ul class="contact" id="contactList"></ul>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Abukar Hassan Omar</div></footer>
+
+<dialog id="box">
+  <img id="boxImg" alt="">
+  <p id="boxCap"></p>
+  <div><button class="btn" id="prev">← Previous</button><button class="btn" id="close">Close</button><button class="btn" id="next">Next →</button></div>
+</dialog>
+
+<script src="config.js"></script>
+<script src="designs.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

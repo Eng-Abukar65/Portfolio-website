@@ -1,0 +1,6 @@
+Website-ka: fur index.html.
+
+1. Xogtaada (email, WhatsApp, sawir): beddel config.js
+2. Shahaadooyinka: sawirka geli certificates/, kadib ku qor "image" gudaha config.js
+3. Design cusub: sawirka geli designs/<folder>/, kadib hal sadar ku dar designs.js
+4. Si internet loo geliyo: folder-kan oo dhan ku soo jiid app.netlify.com/drop
