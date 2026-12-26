@@ -79,17 +79,22 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset
 .gallery img,.cert img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 
 /* Experience timeline */
-.timeline{display:grid;gap:16px;margin-top:24px;position:relative}
-.experience-card{position:relative;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sun);border-radius:12px;padding:20px 24px}
-.experience-card h3{margin:6px 0 2px}
-.experience-card ul{margin:12px 0 0;padding-left:20px;color:var(--mute)}
-.experience-card li+li{margin-top:4px}
-.experience-date{display:inline-block;color:var(--blue);font-weight:700;font-size:14px}
-.experience-company{margin:0;color:var(--mute);font-weight:600}
+.timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.experience-card{position:relative;height:100%;padding:24px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--sun);border-radius:14px;box-shadow:0 8px 24px #1018280d}
+.experience-card h3{margin:14px 0 6px;font-size:20px}
+.experience-card ul{margin:16px 0 0;padding-left:20px;color:var(--mute)}
+.experience-card li+li{margin-top:8px}
+.experience-date{display:inline-block;padding:5px 10px;border-radius:99px;background:var(--alt);color:var(--blue);font-size:13px;font-weight:700}
+.experience-company{margin:0;color:var(--mute);font-size:15px;font-weight:600}
+.experience-card.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s ease;transition-delay:var(--reveal-delay,0ms)}
+.experience-card.reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:900px){.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.timeline{grid-template-columns:1fr}}
 
 @media(hover:hover){
   .skill:hover,.cards article.click:hover{transform:translateY(-8px);box-shadow:0 18px 36px #10182826;border-color:var(--blue)}
   .skill:hover::before{height:8px;background:var(--blue)}
+  .experience-card:hover{transform:translateY(-5px);box-shadow:0 16px 32px #1018281a;border-color:var(--blue)}
   .gallery button:hover{transform:translateY(-5px);box-shadow:0 14px 28px #10182830;border-color:var(--blue)}
   .gallery button:hover img,.cards article.click:hover .cert img{transform:scale(1.06)}
   .gallery button:hover span{color:var(--blue)}

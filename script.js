@@ -48,6 +48,23 @@ function draw() {
 $("more").onclick = () => { limit += PAGE; draw(); };
 draw();
 
+const experienceCards = document.querySelectorAll(".experience-card");
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  experienceCards.forEach((card, i) => {
+    card.classList.add("reveal");
+    card.style.setProperty("--reveal-delay", `${i * 100}ms`);
+    observer.observe(card);
+  });
+}
+
 // Sawirrada bogga hore
 ["Astaanta Wareegsan Dhadhan", "Boodh Burger Macaan", "Ramadaan Mubarak Cagaar", "Koobka Kafeega Cad Asal Coffee"]
   .forEach(name => {

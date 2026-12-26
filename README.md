@@ -3,7 +3,7 @@
 Website (GitHub Pages): https://eng-abukar65.github.io/Portfolio-website/
 
 ## Updates (26 December 2026)
-- Moved My Work before About Me so portfolio projects are seen immediately.
+- Placed About Me immediately before My Work and reordered the navigation links.
 - Added a dedicated Experience section based on the CV.
 - Updated About Me with the CV summary and professional background.
 - Added a Light Mode / Dark Mode button. The choice is remembered.
