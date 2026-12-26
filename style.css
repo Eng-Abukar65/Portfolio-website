@@ -77,6 +77,16 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset
 .skill{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s ease}
 .facts div,.contact li,.showcase img{cursor:default}
 .gallery img,.cert img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+
+/* Experience timeline */
+.timeline{display:grid;gap:16px;margin-top:24px;position:relative}
+.experience-card{position:relative;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sun);border-radius:12px;padding:20px 24px}
+.experience-card h3{margin:6px 0 2px}
+.experience-card ul{margin:12px 0 0;padding-left:20px;color:var(--mute)}
+.experience-card li+li{margin-top:4px}
+.experience-date{display:inline-block;color:var(--blue);font-weight:700;font-size:14px}
+.experience-company{margin:0;color:var(--mute);font-weight:600}
+
 @media(hover:hover){
   .skill:hover,.cards article.click:hover{transform:translateY(-8px);box-shadow:0 18px 36px #10182826;border-color:var(--blue)}
   .skill:hover::before{height:8px;background:var(--blue)}
