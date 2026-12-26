@@ -11,5 +11,6 @@ window.CERTIFICATES = [
   { title: "Adobe Photoshop", detail: "Online course, 6 h 30 min. August 9, 2026", image: "certificates/photoshop.jpg" },
   { title: "Adobe Illustrator & InDesign", detail: "Online course, 12 h. August 9, 2026", image: "certificates/illustrator_indesign.jpg" },
   { title: "Adobe Premiere Pro", detail: "Online course, 5 h. August 9, 2026", image: "certificates/premiere_pro.jpg" },
-  { title: "Adobe After Effects", detail: "Online course, 15 h 57 min. August 9, 2026", image: "certificates/after_effects.jpg" }
+  { title: "Adobe After Effects", detail: "Online course, 15 h 57 min. August 9, 2026", image: "certificates/after_effects.jpg" },
+  { title: "Professional Digital Photography", detail: "Jamhuriya University of Science and Technology. August 10, 2026", image: "certificates/shahaado_scan_professional.jpg" }
 ];
